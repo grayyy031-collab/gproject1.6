@@ -1,5 +1,12 @@
 Changelog
 
+V1.8
+
+- add tampilan baru
+- add ikon dan daftar game
+- add bar freq CPU
+- add warna log
+
 V1.7
 
 - add web ui
